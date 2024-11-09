@@ -1,5 +1,6 @@
 
-![image](https://github.com/user-attachments/assets/5e9b59b3-8302-4cfc-bab6-289f64afa091)
+![image](https://github.com/user-attachments/assets/fe2a8a89-a3cf-4d9b-8b31-f9c0773f2d22)
+
 
 
 The provided code snippet appears to represent an object containing methods and properties related to form submission and state management, likely from a library such as Formik used in React applications. Here’s a clear and concise explanation of its components:
